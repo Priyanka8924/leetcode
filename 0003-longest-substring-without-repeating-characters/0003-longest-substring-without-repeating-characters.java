@@ -10,10 +10,10 @@ class Solution {
             set.remove(s.charAt(left));
             left++;
            }
-          if(!set.contains(right1)){
+         
               set.add(right1);
               max=Math.max(max,right-left+1);
-         }
+       
            right++;
         }
         return max;
