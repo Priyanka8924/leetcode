@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/Priyanka8924/leetcode/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Priyanka8924/leetcode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/Priyanka8924/leetcode/tree/master/0844-backspace-string-compare) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyanka8924/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Priyanka8924/leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2299-strong-password-checker-ii](https://github.com/Priyanka8924/leetcode/tree/master/2299-strong-password-checker-ii) |
 ## Array
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Priyanka8924/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Priyanka8924/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/Priyanka8924/leetcode/tree/master/1920-build-array-from-permutation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyanka8924/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Priyanka8924/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3731-find-missing-elements](https://github.com/Priyanka8924/leetcode/tree/master/3731-find-missing-elements) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Priyanka8924/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Priyanka8924/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/Priyanka8924/leetcode/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/Priyanka8924/leetcode/tree/master/0904-fruit-into-baskets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyanka8924/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Priyanka8924/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3731-find-missing-elements](https://github.com/Priyanka8924/leetcode/tree/master/3731-find-missing-elements) |
 ## Enumeration
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/Priyanka8924/leetcode/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyanka8924/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Recursion
 |  |
 | ------- |
